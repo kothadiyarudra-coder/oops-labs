@@ -1,0 +1,11 @@
+# Compiled binaries & build artifacts
+*.exe
+*.o
+*.out
+output/
+build/
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
